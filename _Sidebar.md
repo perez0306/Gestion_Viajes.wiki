@@ -2,4 +2,4 @@
 
 * [Contenido principal](home)
 * [Requerimientos](Requerimientos)
-* [Casos de uso](Requerimientos)
+* [Casos de uso](Casos-de-Uso)
