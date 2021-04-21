@@ -1,1 +1,10 @@
-| Código | Descripción | Usuario | Desarrollador |
+| Código | Descripción | Usuario | Desarrollador | 
+| ------------- | ------------- |------------- | ------------- |
+| RF_001  | Deseo que la aplicación tenga opciones para crear un registro para registrar los datos del plan de viaje, donde se vaya detalle los destinos, también ingresar valores de los gastos de hospedaje, transporte, comida, recuerdos (entre otros), para saber cuánto se gastó en total durante el viaje.| Diego Tiria| Omar Pérez|
+| RF_002  | Cada vez que se ingrese un valor en pesos colombianos, ir sumando para así tener un gasto total al finalizar el viaje. | Diego Tiria| Omar Pérez|
+| RF_003  | Deseo que cada archivo  de texto que se cree, tenga la opción de colocarle un nombre para diferenciar los archivos para comparar la información. | Diego Tiria| Omar Pérez|
+| RF_004  | Deseo que cuando se inicie la aplicación  muestre los archivos anteriormente creados y al seleccionarlo de las opciones de abrir, modificar(modificar su contenido), eliminar, cambiar nombre y comparar los archivos. | Diego Tiria| Omar Pérez|
+| RF_005  | Deseo que cada archivo se vaya mostrando por hora y fecha de su última modificación.| Diego Tiria| Omar Pérez|
+| RF_006  | Deseo que la aplicación permita ingresar un monto aproximado de lo que se puede gastar durante el viaje, como regalos, comida, hospedaje, transporte y que se pueda comparar con el gasto verdadero en las actividades al finalizar el viaje.| Diego Tiria| Omar Pérez|
+| RF_007  | El programa debe permitir crear, eliminar y modificar los elementos de la lista de proveedores con la que la empresa cuenta para sus viajes de negocio, cada proveedor debe tener un identificador, un nombre, una categoría del servicio que brinda (Alimentación, Hospedaje o Transporte) y una lista con los productos y el precio de cada uno. Con el fin de poder analizar constantemente qué proveedor me brinda mejores precios. | Diego Tiria| Omar Pérez|
+| RF_008  | La lista de empleados se debe obtener de un documento con extensión .csv o .txt recibida directamente del área de Talento Humano para tener la información actualizada de todos empleados de la empresa. | Diego Tiria| Omar Pérez|
