@@ -1,5 +1,5 @@
 # Información del proyecto
 
-* [Contenido](home)
+* [Contenido principal](home)
 * [Requerimientos](Requerimientos)
 * [Casos de uso](Requerimientos)
