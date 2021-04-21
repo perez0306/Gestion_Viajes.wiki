@@ -10,3 +10,6 @@ Proyecto que se encarga de la gestión de los viajes laborales de una empresa, e
 | Server | Apache Tomcat |
 | IDE | NetBeans 8.2 RC |
 
+
+
+Autor: Omar Andres Perez Gil - Estudiante Ing Sistemas / Universidad Central
