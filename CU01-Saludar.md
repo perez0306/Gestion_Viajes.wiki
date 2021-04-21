@@ -1,4 +1,4 @@
-# Identificación
+## Identificación
 
 | Campo | Información | 
 | ------------- | ------------- | 
@@ -11,7 +11,7 @@
 | PostCondiciones | sde|
 | Mockup | f|
  
-# Flujo
+## Flujo
 
 | Autor | Sistema | 
 | ------------- | ------------- | 
