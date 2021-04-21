@@ -1,4 +1,4 @@
 
 | Código | Nombre Corto | Descripción | Prioridad |  
 | ------------- | ------------- | ------------- | ------------- | 
-| CU001 | Saludar | Hola | alta |
+| [CU01](CU01-Saludar) | Saludar | Hola | alta |
