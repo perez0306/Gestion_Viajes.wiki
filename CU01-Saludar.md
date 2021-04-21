@@ -11,3 +11,8 @@
 | PostCondiciones | sde|
 | Mockup | f|
  
+# Flujo
+
+| Autor | Sistema | 
+| ------------- | ------------- | 
+| Autor | Omar Pérez - 20/04/2021 |
