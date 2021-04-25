@@ -1,7 +1,7 @@
 
 | Código | Nombre Corto | Descripción | Prioridad |  
 | ------------- | ------------- | ------------- | ------------- | 
-| [CU01](CU01 Agregar Items) | Agregar ítems del viaje | La aplicación me va a permitir registrar los ítems del viaje laboral, donde se va a registrar que empleado va a viajar, destino, tiquetes, alimentación | Alta |
+| [CU01](CU01-AgregarItems) | Agregar ítems del viaje | La aplicación me va a permitir registrar los ítems del viaje laboral, donde se va a registrar que empleado va a viajar, destino, tiquetes, alimentación | Alta |
 | [CU02](CU02-EliminarItems) | Eliminar ítems del viaje | La aplicación me va a permitir eliminar los ítems del viaje laboral antes elegidos, en caso de ser necesario eliminar un ítem del viaje | Alta |
 | [CU03](CU03-ModificarItems) | Modificar ítems del viaje | La aplicación me va a permitir modificar los ítems del viaje laboral antes elegidos, para realizar posibles cambios en el plan de viaje | Alta |
 | [CU04](CU04-SumarItems) | Sumar ítems del viaje | La aplicación va a sumar los ítems seleccionados del viajes para saber cuanto se va a gastar en el viaje | Alta |
