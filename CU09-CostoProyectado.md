@@ -3,25 +3,25 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | sde|
-| Descripción | sde|
-| Datos de Entrada | x,y,z|
-| Datos de Salida | N/A |
+| Nombre | Registrar fecha de modificación |
+| Descripción | Cada vez que se requiere modificar un archivo con la información de los viajes se debe guardar su fecha de modificación|
+| Datos de Entrada (Tipo) | Nombre documento (Str) |
+| Datos de Salida (Tipo)| succesfuly |
 | Actor | Diego Tiria |
-| Requerimiento Base | sde|
-| PreCondiciones | sde|
-| PostCondiciones | sde|
-| Mockup | f|
+| Requerimiento Base | RF_005 |
+| Precondiciones | Se debió haber selecciona un archivo, botón modificar, confirmar cambios de la modificación |
+| Postcondiciones | Se regresa a la lista de archivos del historial de los viajes |
+| Mockup | Imagen|
  
 ## Flujo
 
 | Actor | Sistema | 
 | ------------- | ------------- | 
-| 1. acción 1 | consulta en BD|
+| 1. Confirmar guardado del archivo | Se tomara la hora y fecha actual del sistema para dejarlo en el archivo como ultima modificación |
+
 
 ## Excepciones
 
 | Paso | Solución | 
 | ------------- | ------------- | 
-| 3. Los datos no son vacion (ej) | |3.1 No almacenar|
-|    |3.2 mensaje en pantalla| 
+| 2. No se recibe modificación de ningún archivo de viajes| 2.1 No tomar hora y fecha del sistema|
