@@ -3,25 +3,26 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | sde|
-| Descripción | sde|
-| Datos de Entrada | x,y,z|
-| Datos de Salida | N/A |
+| Nombre | Eliminar ítems del viaje |
+| Descripción | La aplicación me va a permitir eliminar los ítems del viaje laboral antes elegidos, en caso de ser necesario eliminar un ítem del viaje |
+| Datos de Entrada (Tipo) | Identificador viaje (int)|
+| Datos de Salida (Tipo)| Succesfuly |
 | Actor | Diego Tiria |
-| Requerimiento Base | sde|
-| PreCondiciones | sde|
-| PostCondiciones | sde|
-| Mockup | f|
+| Requerimiento Base | RF_001 |
+| Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje y botón eliminar ítem |
+| Postcondiciones | Se debe restar el valor del item al acumulado que lleva el viaje |
+| Mockup | Imagen|
  
 ## Flujo
 
 | Actor | Sistema | 
 | ------------- | ------------- | 
-| 1. acción 1 | consulta en BD|
+| 1. Botón iniciar viaje | Cargar interfaz que contiene ítems que se tienen seleccionados en ese momento |
+| 2. Botón eliminar ítem | Restar el valor del ítem al acumulado que se llevaba, mostrar en pantalla el valor actualizado |
 
 ## Excepciones
 
 | Paso | Solución | 
 | ------------- | ------------- | 
-| 3. Los datos no son vacion (ej) | |3.1 No almacenar|
-|    |3.2 mensaje en pantalla| 
+| 3. Ítem no seleccionado anteriormente | 3.1 No eliminar|
+| |3.2. mensaje en pantalla| 
