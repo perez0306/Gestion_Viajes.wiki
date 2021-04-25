@@ -3,28 +3,26 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | Agregar ítems del viaje |
-| Descripción | La aplicación me va a permitir registrar los ítems del viaje laboral, donde se va a registrar que empleado va a viajar, destino, tiquetes, alimentación|
-| Datos de Entrada (Tipo) | Empleado (Str), Destino (Str), tiquetes (Str), alimentación (Str), otros (Str)|
-| Datos de Salida (Tipo)| Valor viaje (double)|
+| Nombre | Eliminar ítems del viaje |
+| Descripción | La aplicación me va a permitir eliminar los ítems del viaje laboral antes elegidos, en caso de ser necesario eliminar un ítem del viaje |
+| Datos de Entrada (Tipo) | Identificador viaje (int)|
+| Datos de Salida (Tipo)| Succesfuly |
 | Actor | Diego Tiria |
 | Requerimiento Base | RF_001 |
-| Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje y botón agregar ítem, tener los datos completamente cargados para cada dato de entrada |
-| Postcondiciones | Se debe ir dando el valor final cada vez que se agregue un ítem  |
+| Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje y botón eliminar ítem |
+| Postcondiciones | Se debe restar el valor del item al acumulado que lleva el viaje |
 | Mockup | Imagen|
  
 ## Flujo
 
 | Actor | Sistema | 
 | ------------- | ------------- | 
-| 1. Botón iniciar viaje | Cargar interfaz que contiene ítems en cada dato de entrada |
-| 2. Botón agregar ítem | Calcular la suma del valor acumulado que se llevaba con el del ítem |
+| 1. Botón iniciar viaje | Cargar interfaz que contiene ítems que se tienen seleccionados en ese momento |
+| 2. Botón eliminar ítem | Restar el valor del ítem al acumulado que se llevaba, mostrar en pantalla el valor actualizado |
 
 ## Excepciones
 
 | Paso | Solución | 
 | ------------- | ------------- | 
-| 3. Los datos son vacíos | 3.1 No almacenar|
+| 3. Ítem no seleccionado anteriormente | 3.1 No eliminar|
 | |3.2. mensaje en pantalla| 
-| 4. Tipo de dato incorrecto | 4.1 No almacenar|
-| |4.2. mensaje en pantalla| 
