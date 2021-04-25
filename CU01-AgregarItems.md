@@ -24,5 +24,7 @@
 
 | Paso | Solución | 
 | ------------- | ------------- | 
-| 3. Los datos son vacíos | |3.1 No almacenar|
-|    |3.2 mensaje en pantalla| 
+| 3. Los datos son vacíos | 3.1 No almacenar|
+| |3.2. mensaje en pantalla| 
+| 4. Tipo de dato incorrecto | 4.1 No almacenar|
+| |4.2. mensaje en pantalla| 
