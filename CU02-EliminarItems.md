@@ -6,7 +6,7 @@
 | Nombre | Eliminar ítems del viaje |
 | Descripción | La aplicación me va a permitir eliminar los ítems del viaje laboral antes elegidos, en caso de ser necesario eliminar un ítem del viaje |
 | Datos de Entrada (Tipo) | Identificador viaje (int)|
-| Datos de Salida (Tipo)| Succesfuly |
+| Datos de Salida (Tipo)| Valor viaje (double |
 | Actor | Diego Tiria |
 | Requerimiento Base | RF_001 |
 | Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje y botón eliminar ítem |
