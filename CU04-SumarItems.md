@@ -3,30 +3,27 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | Modificar ítems del viaje |
-| Descripción | La aplicación me va a permitir modificar los ítems del viaje laboral antes elegidos, para realizar posibles cambios en el plan de viaje |
-| Datos de Entrada (Tipo) | Empleado (Str), Destino (Str), tiquetes (Str), alimentación (Str), otros (Str)|
-| Datos de Salida (Tipo)| Valor viaje (double) |
+| Nombre | Sumar ítems del viaje |
+| Descripción | La aplicación va a sumar los ítems seleccionados del viajes para saber cuanto se va a gastar en el viaje |
+| Datos de Entrada (Tipo) | Valor ítem (double) |
+| Datos de Salida (Tipo)| Valor acumulado ítems (double) |
 | Actor | Diego Tiria |
-| Requerimiento Base | RF_001 |
-| Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje y botón modificar ítem |
-| Postcondiciones | Se debe modificar el valor del ítem al acumulado que lleva el viaje |
+| Requerimiento Base | RF_002 |
+| Precondiciones | Se debe abrir la aplicación, Haber agregado, modificado o eliminado un ítem para poder hacer la nueva suma del acumulado |
+| Postcondiciones | Se debe modificar el valor acumulado que lleva el viaje laboral |
 | Mockup | Imagen|
  
 ## Flujo
 
 | Actor | Sistema | 
 | ------------- | ------------- | 
-| 1. Botón iniciar viaje | Cargar interfaz que contiene ítems que se tienen seleccionados en ese momento |
-| 2. Botón modificar ítem | Actualizar el valor del ítem seleccionado al acumulado que se llevaba, mostrar en pantalla el valor actualizado del acumulado |
+| 1. Botón agregar ítem | Realizar nuevamente la suma con los ítems activos|
+| 2. Botón eliminar ítem |Realizar nuevamente la suma con los ítems activos 
+| 3. Botón modificar ítem | Realizar nuevamente la suma con los ítems activos|
 
 ## Excepciones
 
 | Paso | Solución | 
 | ------------- | ------------- | 
-| 3. Tipo de dato incorrecto | 3.1 No modificar |
-| |3.2. mensaje en pantalla| 
-| 4. Datos vacíos | 4.1 No modificar |
-| |4.2. mensaje en pantalla| 
-| 5. Ítem no seleccionado anteriormente | 5.1 No modificar |
-| |5.2. mensaje en pantalla| 
+| 4. No tener un cambio en los ítems | 4.1 No sumar |
+
