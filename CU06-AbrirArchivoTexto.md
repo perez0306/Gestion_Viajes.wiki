@@ -3,12 +3,12 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | Eliminar ítems del viaje |
-| Descripción | La aplicación me va a permitir eliminar los ítems del viaje laboral antes elegidos, en caso de ser necesario eliminar un ítem del viaje |
-| Datos de Entrada (Tipo) | Identificador viaje (int)|
-| Datos de Salida (Tipo)| Valor viaje (double |
+| Nombre | Asignar nombre al archivo |
+| Descripción | Una vez confirmado los costos del viaje me debe permitir asignar un nombre al archivo de texto que contiene la información del viaje |
+| Datos de Entrada (Tipo) | Nombre documento (Str)|
+| Datos de Salida (Tipo)| succesfuly |
 | Actor | Diego Tiria |
-| Requerimiento Base | RF_001 |
+| Requerimiento Base | RF_003 |
 | Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje y botón eliminar ítem |
 | Postcondiciones | Se debe restar el valor del item al acumulado que lleva el viaje |
 | Mockup | Imagen|
