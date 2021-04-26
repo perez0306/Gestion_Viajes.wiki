@@ -3,25 +3,25 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | Registrar fecha de modificación |
-| Descripción | Cada vez que se requiere modificar un archivo con la información de los viajes se debe guardar su fecha de modificación|
-| Datos de Entrada (Tipo) | Nombre documento (Str) |
-| Datos de Salida (Tipo)| succesfuly |
+| Nombre | Costo Proyectado |
+| Descripción | La aplicación va a permitir hacer una proyección de lo que posiblemente se va a gastar en el viaje|
+| Datos de Entrada (Tipo) | Acumulado (Double) |
+| Datos de Salida (Tipo)| Acumulado (Double)|
 | Actor | Diego Tiria |
-| Requerimiento Base | RF_005 |
-| Precondiciones | Se debió haber selecciona un archivo, botón modificar, confirmar cambios de la modificación |
-| Postcondiciones | Se regresa a la lista de archivos del historial de los viajes |
+| Requerimiento Base | RF_006 |
+| Precondiciones | Una vez oprimido crear viaje, se debe diligenciar el campo de monto proyectado |
+| Postcondiciones | Se guarda el diligenciado  |
 | Mockup | Imagen|
  
 ## Flujo
 
 | Actor | Sistema | 
 | ------------- | ------------- | 
-| 1. Confirmar guardado del archivo | Se tomara la hora y fecha actual del sistema para dejarlo en el archivo como ultima modificación |
+| 1. Guardar monto | Se tomara monto recibido por teclado |
 
 
 ## Excepciones
 
 | Paso | Solución | 
 | ------------- | ------------- | 
-| 2. No se recibe modificación de ningún archivo de viajes| 2.1 No tomar hora y fecha del sistema|
+| 2. No se recibe monto por teclado| 2.1 Mensaje en pantalla|
