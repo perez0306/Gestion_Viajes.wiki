@@ -11,7 +11,8 @@
 | Requerimiento Base | RF_001 |
 | Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje y botón modificar ítem |
 | Postcondiciones | Se debe modificar el valor del ítem al acumulado que lleva el viaje |
-| Mockup | Imagen|
+| Mockup |![WhatsApp Image 2021-05-04 at 7 17 34 PM (1)](https://user-images.githubusercontent.com/48537584/117085556-c2d84480-ad0f-11eb-8bb2-9a7d489c5bad.jpeg)
+|
  
 ## Flujo
 
