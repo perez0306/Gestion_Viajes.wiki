@@ -11,7 +11,8 @@
 | Requerimiento Base | RF_002 |
 | Precondiciones | Se debe abrir la aplicación, Haber agregado, modificado o eliminado un ítem para poder hacer la nueva suma del acumulado |
 | Postcondiciones | Se debe modificar el valor acumulado que lleva el viaje laboral |
-| Mockup | Imagen|
+| Mockup | ![WhatsApp Image 2021-05-04 at 7 17 34 PM](https://user-images.githubusercontent.com/48537584/117085591-d5527e00-ad0f-11eb-993f-afe08845ec51.jpeg)
+|
  
 ## Flujo
 
