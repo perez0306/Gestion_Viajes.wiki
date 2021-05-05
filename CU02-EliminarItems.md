@@ -11,7 +11,8 @@
 | Requerimiento Base | RF_001 |
 | Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje y botón eliminar ítem |
 | Postcondiciones | Se debe restar el valor del item al acumulado que lleva el viaje |
-| Mockup | https://github.com/perez0306/Gestion_Viajes/issues/2#issue-875943577|
+| Mockup |![WhatsApp Image 2021-05-04 at 7 17 34 PM (2)](https://user-images.githubusercontent.com/48537584/117085527-b0f6a180-ad0f-11eb-8b3b-8aa26f6e3cdc.jpeg)
+|
  
 ## Flujo
 
