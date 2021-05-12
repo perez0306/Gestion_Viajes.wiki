@@ -3,25 +3,25 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | Asignar nombre al archivo |
-| Descripción | Una vez confirmado los costos del viaje me debe permitir asignar un nombre al archivo de texto que contiene la información del viaje |
+| Nombre | Abrir al archivo |
+| Descripción | Se debe permitir abrir un archivo que contiene la información de los viajes realizados en la empresa. Este se abrirá en cualquier editor de texto con el que cuente el equipo. |
 | Datos de Entrada (Tipo) | Nombre archivo (Str) |
-| Datos de Salida (Tipo)| succesfuly |
+| Datos de Salida (Tipo)| Archivo (.txt) |
 | Actor | Diego Tiria |
-| Requerimiento Base | RF_003 |
-| Precondiciones | Se debe tener la información completa y confirmada del vieja, se debe seleccionar el botón guardar |
-| Postcondiciones | Se muestra un mensaje de confirmación del guardado |
+| Requerimiento Base | RF_004 |
+| Precondiciones | Debe existir el documento solicitado, se debe colocar el nombre exacto del documento. |
+| Postcondiciones | Se muestra en pantalla en documento seleccionado |
 | Mockup | Imagen|
  
 ## Flujo
 
 | Actor | Sistema | 
 | ------------- | ------------- | 
-| 1. Botón guardar | Guarda la información en el archivo |
+| 1. Botón abrir | Muestra en pantalla el documento de texto |
 
 ## Excepciones
 
 | Paso | Solución | 
 | ------------- | ------------- | 
-| 2. No recibir un nombre para el archivo | 2.1 No guardar |
+| 2. No recibir un nombre para el archivo | 2.1 No abrir |
 | | 2.2 Mensaje en pantalla |
