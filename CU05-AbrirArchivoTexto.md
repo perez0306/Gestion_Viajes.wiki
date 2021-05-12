@@ -25,3 +25,5 @@
 | ------------- | ------------- | 
 | 2. No recibir un nombre para el archivo | 2.1 No abrir |
 | | 2.2 Mensaje en pantalla |
+| 3. Nombre incorrecto del archivo | 3.1 No abrir |
+| | 3.2 Mensaje en pantalla |
