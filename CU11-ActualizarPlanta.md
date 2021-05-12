@@ -3,12 +3,12 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | Gestión lista de empleados |
-| Descripción | La aplicación me va a permitir hacer gestión a la lista de los empleados de la empresa|
-| Datos de Entrada (Tipo) | Nombre empleado (Str), id empleado (int), area (Str) |
-| Datos de Salida (Tipo)| Objeto empleado List|
+| Nombre | Actualizar planta |
+| Descripción | El usuario tiene la posibilidad de actualizar la planta de empleados de la empresa en el momento que lo vea conveniente.|
+| Datos de Entrada (Tipo) | archivo (.txt) |
+| Datos de Salida (Tipo)| empleados (List<Object>)|
 | Actor | Diego Tiria |
-| Requerimiento Base | RF_008 |
+| Requerimiento Base | RF_007 |
 | Precondiciones | Se debe seleccionar botón gestión empleados, elegir botón actualizar planta empleados)|
 | Postcondiciones | Se actualiza la planta de empleados del programa, volver interfaz principal|
 | Mockup | Imagen|
