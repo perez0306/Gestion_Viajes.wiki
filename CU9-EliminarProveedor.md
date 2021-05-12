@@ -3,25 +3,25 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | Costo Proyectado |
-| Descripción | La aplicación va a permitir hacer una proyección de lo que posiblemente se va a gastar en el viaje|
-| Datos de Entrada (Tipo) | Acumulado (Double) |
-| Datos de Salida (Tipo)| Acumulado (Double)|
+| Nombre | Eliminar proveedor |
+| Descripción | El usuario va a poder eliminar un proveedor de servicios para los viajes de la empresa. |
+| Datos de Entrada (Tipo) | proveedor (Object) |
+| Datos de Salida (Tipo)| proveedores (List<Object>)|
 | Actor | Diego Tiria |
 | Requerimiento Base | RF_006 |
-| Precondiciones | Una vez oprimido crear viaje, se debe diligenciar el campo de monto proyectado |
-| Postcondiciones | Se guarda el diligenciado  |
+| Precondiciones |Se debe haber accedido a la lista de proveedores, se debe presionar el botón eliminar|
+| Postcondiciones | 	Se regresa a la lista actualizada de proveedores de servicios de los viajes  |
 | Mockup | Imagen|
  
 ## Flujo
 
 | Actor | Sistema | 
 | ------------- | ------------- | 
-| 1. Guardar monto | Se tomara monto recibido por teclado |
+| 1. Eliminar proveedor | Se elimina proveedor de la lista de proveedores.|
 
 
 ## Excepciones
 
 | Paso | Solución | 
 | ------------- | ------------- | 
-| 2. No se recibe monto por teclado| 2.1 Mensaje en pantalla|
+| 2. No se confirma eliminado | 2.1 No realizar modificación a la lista de proveedores|
