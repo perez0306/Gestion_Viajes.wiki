@@ -1,14 +1,14 @@
 
 | Código | Nombre Corto | Descripción | Prioridad |  
 | ------------- | ------------- | ------------- | ------------- | 
-| [CU01](CU01-AgregarItems) | Agregar ítems del viaje | La aplicación me va a permitir registrar los ítems del viaje laboral, donde se va a registrar que empleado va a viajar, destino, tiquetes, alimentación | Alta |
-| [CU02](CU02-EliminarItems) | Eliminar ítems del viaje | La aplicación me va a permitir eliminar los ítems del viaje laboral antes elegidos, en caso de ser necesario eliminar un ítem del viaje | Alta |
-| [CU03](CU03-ModificarItems) | Modificar ítems del viaje | La aplicación me va a permitir modificar los ítems del viaje laboral antes elegidos, para realizar posibles cambios en el plan de viaje | Alta |
-| [CU04](CU04-SumarItems) | Sumar ítems del viaje | La aplicación va a sumar los ítems seleccionados del viajes para saber cuanto se va a gastar en el viaje | Alta |
-| [CU05](CU05-NombrarArchivoTexto) | Asignar nombre al archivo | Una vez confirmado los costos del viaje me debe permitir asignar un nombre al archivo de texto que contiene la información del viaje | Baja |
-| [CU06](CU06-AbrirArchivoTexto) | Abrir archivo  | Se debe permitir abrir un archivo que contiene la información de los viajes realizados en la empresa de igual manera se podrá cerrar el archivo con la información | Media |
-| [CU07](CU07-ModificarArchivoTexto) | Modificar archivo | Una vez abierto el archivo con la información se puede modificar los campos del viaje en caso de que se requiere una corrección de lo gastado en el viaje | Media |
-| [CU08](CU08-RegistrarFechaModificacion) | Registrar fecha de modificación | Cada vez que se requiere modificar un archivo con la información de los viajes se debe guardar su fecha de modificación  | Baja |
-| [CU09](CU09-CostoProyectado) | Costo Proyectado | La aplicación va a permitir hacer una proyección de lo que posiblemente se va a gastar en el viaje | Baja |
-| [CU10](CU10-ListaProvedores) | Gestión lista de proveedores | La aplicación me va a permitir hacer gestión a la lista de los proveedores de servicios de los viajes con el que cuenta la empresa | Medio |
-| [CU11](CU11-ListaEmpleados) | Gestión lista de empleados | La aplicación me va a permitir hacer gestión a la lista de los empleados de la empresa | Medio |
+| [CU01](CU01-AgregarItems) | Agregar ítems del viaje | La aplicación me va a permitir añadir ítems de lo gastado en el viaje. Cada ítem es el servicio o producto que uso el empleado en el viaje. | Alta |
+| [CU02](CU02-EliminarItems) | Eliminar ítems del viaje | La aplicación me va a permitir eliminar los ítems añadidos anteriormente. | Alta |
+| [CU03](CU03-SumarItems) | Sumar ítems del viaje | La aplicación va a sumar cada vez que se agregue o elimine un ítem del viaje, teniendo siempre el monto actualizado de lo se va a gastar en el viaje | Alta |
+| [CU04](CU04-NombrarArchivoTexto) | Asignar nombre al archivo | Una vez presionado el botón "guardar" al finalizar la gestión de un viaje, se solicitara al usuario un nombre para el archivo que contendrá la información del viaje | Baja |
+| [CU05](CU05-AbrirArchivoTexto) | Abrir archivo  | Se debe permitir abrir un archivo que contiene la información de los viajes realizados en la empresa. Este se abrirá en cualquier editor de texto con el que cuente el equipo.  | Media |
+| [CU06](CU06-EliminarArchivoTexto) | Eliminar archivo de texto| Se debe permitir al usuario eliminar un archivo de texto de un viaje pasado.  | Baja |
+| [CU7](CU7-MontoAproximado) | Valor proyectado| El programa me va a permitir crear una proyección de lo que se tiene pensado gastar, al final este valor se podrá comparar con el valor realmente gastado. | Medio |
+| [CU8](CU8-AñadirProveedor) | Añadir proveedor | El usuario va a poder añadir un nuevo proveedor de servicios para los viajes de la empresa | Medio |
+| [CU9](CU8-EliminarProveedor) | Eliminar proveedor | El usuario va a poder eliminar un proveedor de servicios para los viajes de la empresa | Medio |
+| [C10](CU10-ModificarProveedor) | Modificar proveedor | El usuario va a poder modificar un proveedor de servicios para los viajes de la empresa | Medio |
+| [C11](CU11-ActualizarPlanta) | Actualizar planta| El usuario tiene la posibilidad de actualizar la planta de empleados de la empresa en el momento que lo vea conveniente | Alta |
