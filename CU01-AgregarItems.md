@@ -4,8 +4,8 @@
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
 | Nombre | Agregar ítems del viaje |
-| Descripción | La aplicación me va a permitir registrar los ítems del viaje laboral, donde se va a registrar que empleado va a viajar, destino, tiquetes, alimentación|
-| Datos de Entrada (Tipo) | Empleado (Str), Destino (Str), tiquetes (Str), alimentación (Str), otros (Str)|
+| Descripción | La aplicación me va a permitir añadir ítems de lo gastado en el viaje. Cada ítem es el servicio o producto que uso el empleado en el viaje.|
+| Datos de Entrada (Tipo) | items (List<Object>) |
 | Datos de Salida (Tipo)| Valor viaje (double)|
 | Actor | Diego Tiria |
 | Requerimiento Base | RF_001 |
