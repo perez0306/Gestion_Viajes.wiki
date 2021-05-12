@@ -3,32 +3,28 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | Modificar archivo |
-| Descripción | Una vez abierto el archivo con la información se puede modificar los campos del viaje en caso de que se requiere una corrección de lo gastado en el viaje|
-| Datos de Entrada (Tipo) | Nombre documento (Str) Empleado (Str), Destino (Str), tiquetes (Str), alimentación (Str), otros (Str)|
-| Datos de Salida (Tipo)| succesfuly |
+| Nombre | Valor proyectado |
+| Descripción | El programa me va a permitir crear una proyección de lo que se tiene pensado gastar, al final este valor se podrá comparar con el valor realmente gastado.|
+| Datos de Entrada (Tipo) | valor (double) |
+| Datos de Salida (Tipo)| valorDiferencia (double) |
 | Actor | Diego Tiria |
-| Requerimiento Base | RF_004 |
-| Precondiciones | Se debe seleccionar un archivo, seleccionar el botón modificar |
-| Postcondiciones | Mostrar en una nueva interfaz la información del archivo seleccionado para poder modificarla|
+| Requerimiento Base | RF_005 |
+| Precondiciones | Se debe crear un nuevo viaje, llenar el campo del valor proyecto  |
+| Postcondiciones | Una vez el viaje haya sido llenado completamente comparar el valor real con el valor proyectado que se planteo al comienzo de la gestión|
 | Mockup | Imagen|
  
 ## Flujo
 
 | Actor | Sistema | 
 | ------------- | ------------- | 
-| 1. Seleccionar botón modificar | Cargar en la interfaz la información del archivo seleccionado en sus correspondientes campos para poder realizar la modificación |
-| 2. Seleccionar ítem para modificación | Permitir recibir datos por teclado para la modificación |
-| 3. Confirmar modificación| Enviar mensaje de confirmación a la modificación |
-| 4. Cancelar modificación| Regresar a los datos del archivo seleccionado|
-
+| 1. Input monto proyectado  | Almacenar el valor proyectado para ser comparado con el valor real que a tenido el viaje. |
 
 
 ## Excepciones
 
 | Paso | Solución | 
 | ------------- | ------------- | 
-| 5. No se selecciona ningún archivo| 5.1 No permitir modificación|
-| |5.2. mensaje en pantalla| 
-| 6. Tipo de datos ingresados incorrectos | 6.1 No permitir modificación|
-| |6.2. mensaje en pantalla| 
+| 1. No recibir un tipo de dato correcto | 1.1 No almacenar el valor proyectado|
+| |1.2. mensaje en pantalla| 
+| 2. No recibir un valor en el input| 2.1 No almacenar el valor proyectado|
+| |2.2. mensaje en pantalla| 
