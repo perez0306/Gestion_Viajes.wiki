@@ -9,6 +9,6 @@
 | [CU06](CU06-EliminarArchivoTexto) | Eliminar archivo de texto| Se debe permitir al usuario eliminar un archivo de texto de un viaje pasado.  | Baja |
 | [CU7](CU7-MontoAproximado) | Valor proyectado| El programa me va a permitir crear una proyección de lo que se tiene pensado gastar, al final este valor se podrá comparar con el valor realmente gastado. | Medio |
 | [CU8](CU8-AñadirProveedor) | Añadir proveedor | El usuario va a poder añadir un nuevo proveedor de servicios para los viajes de la empresa | Medio |
-| [CU9](CU8-EliminarProveedor) | Eliminar proveedor | El usuario va a poder eliminar un proveedor de servicios para los viajes de la empresa | Medio |
+| [CU9](CU9-EliminarProveedor) | Eliminar proveedor | El usuario va a poder eliminar un proveedor de servicios para los viajes de la empresa | Medio |
 | [C10](CU10-ModificarProveedor) | Modificar proveedor | El usuario va a poder modificar un proveedor de servicios para los viajes de la empresa | Medio |
 | [C11](CU11-ActualizarPlanta) | Actualizar planta| El usuario tiene la posibilidad de actualizar la planta de empleados de la empresa en el momento que lo vea conveniente | Alta |
