@@ -11,7 +11,7 @@
 | Requerimiento Base | RF_007 |
 | Precondiciones | Se debe seleccionar botón gestión empleados, elegir botón actualizar planta empleados)|
 | Postcondiciones | Se actualiza la planta de empleados del programa, volver interfaz principal|
-| Mockup | Imagen|
+| Mockup |![imagen](https://user-images.githubusercontent.com/48537584/118071107-bc2f7a00-b36c-11eb-8987-a67106b9c55e.png)|
  
 ## Flujo
 
