@@ -11,7 +11,7 @@
 | Requerimiento Base | RF_004 |
 | Precondiciones | Debe existir el documento solicitado, se debe colocar el nombre exacto del documento. |
 | Postcondiciones | Se muestra en pantalla en documento seleccionado |
-| Mockup | Imagen|
+| Mockup | ![imagen](https://user-images.githubusercontent.com/48537584/118069684-34e10700-b36a-11eb-90d5-158216c2d06e.png)|
  
 ## Flujo
 
