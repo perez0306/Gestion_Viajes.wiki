@@ -11,8 +11,7 @@
 | Requerimiento Base | RF_002 |
 | Precondiciones | Se debe abrir la aplicación, crear un nuevo viaje en el programa y agregar o eliminar mínimo un ítem del viaje.|
 | Postcondiciones | Se debe realizar la suma con los valores de los nuevos ítems modificados. |
-| Mockup |![WhatsApp Image 2021-05-04 at 7 17 34 PM (2)](https://user-images.githubusercontent.com/48537584/117085527-b0f6a180-ad0f-11eb-8b3b-8aa26f6e3cdc.jpeg)
-|
+| Mockup |![imagen](https://user-images.githubusercontent.com/48537584/118068720-7b356680-b368-11eb-9326-5d13051dea9a.png)|
  
 ## Flujo
 
