@@ -11,7 +11,7 @@
 | Requerimiento Base | RF_004 |
 | Precondiciones | Seleccionar el botón para eliminar archivos de viajes anteriores |
 | Postcondiciones | Mostrar en una nueva interfaz la confirmación de eliminado del archivo seleccionado |
-| Mockup | Imagen|
+| Mockup |![imagen](https://user-images.githubusercontent.com/48537584/118069779-6659d280-b36a-11eb-819b-1dac0fc23316.png)|
  
 ## Flujo
 
