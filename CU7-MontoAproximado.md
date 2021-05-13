@@ -11,7 +11,7 @@
 | Requerimiento Base | RF_005 |
 | Precondiciones | Se debe crear un nuevo viaje, llenar el campo del valor proyecto  |
 | Postcondiciones | Una vez el viaje haya sido llenado completamente comparar el valor real con el valor proyectado que se planteo al comienzo de la gestión|
-| Mockup | Imagen|
+| Mockup |![imagen](https://user-images.githubusercontent.com/48537584/118069915-a325c980-b36a-11eb-812c-b52cc9027f4c.png)|
  
 ## Flujo
 
