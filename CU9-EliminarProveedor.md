@@ -11,7 +11,7 @@
 | Requerimiento Base | RF_006 |
 | Precondiciones |Se debe haber accedido a la lista de proveedores, se debe presionar el botón eliminar|
 | Postcondiciones | 	Se regresa a la lista actualizada de proveedores de servicios de los viajes  |
-| Mockup | Imagen|
+| Mockup |![imagen](https://user-images.githubusercontent.com/48537584/118070895-5fcc5a80-b36c-11eb-909e-c0a1f6cf9a52.png)|
  
 ## Flujo
 
