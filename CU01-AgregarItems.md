@@ -11,7 +11,8 @@
 | Requerimiento Base | RF_001 |
 | Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje y botón agregar ítem, tener los datos completamente cargados para cada dato de entrada |
 | Postcondiciones | Se debe ir dando el valor final cada vez que se agregue un ítem  |
-| Mockup | ![WhatsApp Image 2021-05-04 at 7 17 35 PM](https://user-images.githubusercontent.com/48537584/117085496-96242d00-ad0f-11eb-914d-343fa03eafb4.jpeg) |
+| Mockup | ![imagen](https://user-images.githubusercontent.com/48537584/118068446-0104e200-b368-11eb-933c-31e323278a20.png)
+ |
  
 ## Flujo
 
