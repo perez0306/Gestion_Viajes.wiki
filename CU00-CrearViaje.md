@@ -11,7 +11,7 @@
 | Requerimiento Base | RF_001 |
 | Precondiciones | Se debe abrir la aplicación, Seleccionar el botón para crear viaje |
 | Postcondiciones | Se debe ir dando el valor final cada vez que se agregue un ítem  |
-| Mockup | ![imagen](https://user-images.githubusercontent.com/48537584/118068446-0104e200-b368-11eb-933c-31e323278a20.png)|
+| Mockup | ![imagen](https://user-images.githubusercontent.com/48537584/118205298-a03bdf00-b425-11eb-8f23-c0919809868d.png)|
  
 ## Flujo
 
