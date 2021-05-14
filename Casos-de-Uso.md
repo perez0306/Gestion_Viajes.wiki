@@ -8,7 +8,7 @@
 | [CU05](CU05-AbrirArchivoTexto) | Abrir archivo  | Se debe permitir abrir un archivo que contiene la información de los viajes realizados en la empresa. Este se abrirá en cualquier editor de texto con el que cuente el equipo.  | Media |
 | [CU06](CU06-EliminarArchivoTexto) | Eliminar archivo de texto| Se debe permitir al usuario eliminar un archivo de texto de un viaje pasado.  | Baja |
 | [CU7](CU7-MontoAproximado) | Valor proyectado| El programa me va a permitir crear una proyección de lo que se tiene pensado gastar, al final este valor se podrá comparar con el valor realmente gastado. | Medio |
-| [CU8](CU8-AñadirProveedor) | Añadir proveedor | El usuario va a poder añadir un nuevo proveedor de servicios para los viajes de la empresa | Medio |
-| [CU9](CU9-EliminarProveedor) | Eliminar proveedor | El usuario va a poder eliminar un proveedor de servicios para los viajes de la empresa | Medio |
-| [C10](CU10-ModificarProveedor) | Modificar proveedor | El usuario va a poder modificar un proveedor de servicios para los viajes de la empresa | Medio |
+| [CU8](CU8-AñadirProducto-Servicio) | Añadir Producto/Servicio | El usuario va a poder añadir un nuevo producto o servicio para los viajes de la empresa | Medio |
+| [CU9](CU9-EliminarProducto-Servicio) | Eliminar Producto/Servicio | El usuario va a poder eliminar un producto o servicio para los viajes de la empresa | Medio |
+| [C10](CU10-ModificarProducto-Servicio) | Modificar Producto-Servicio | El usuario va a poder modificar un  producto o servicio para los viajes de la empresa | Medio |
 | [C11](CU11-ActualizarPlanta) | Actualizar planta| El usuario tiene la posibilidad de actualizar la planta de empleados de la empresa en el momento que lo vea conveniente | Alta |
