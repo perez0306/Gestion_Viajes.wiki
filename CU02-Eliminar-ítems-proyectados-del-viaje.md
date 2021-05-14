@@ -3,9 +3,9 @@
 | Campo | Información | 
 | ------------- | ------------- | 
 | Autor | Omar Pérez - 20/04/2021 |
-| Nombre | Eliminar ítems del viaje |
+| Nombre |Eliminar ítems proyectados del viaje|
 | Descripción | La aplicación me va a permitir eliminar los ítems añadidos anteriormente. Se debe aclarar que se debe haber creado un mínimo un ítem para esta funcionalidad. |
-| Datos de Entrada (Tipo) | item (Object) |
+| Datos de Entrada (Tipo) | nombre(Str) |
 | Datos de Salida (Tipo)| Valor viaje (double) |
 | Actor | Diego Tiria |
 | Requerimiento Base | RF_001 |
