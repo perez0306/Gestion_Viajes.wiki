@@ -1,6 +1,6 @@
 | Código | Descripción | Usuario | Desarrollador | 
 | ------------- | ------------- |------------- | ------------- |
-| RF_001  | Deseo que la aplicación tenga la opción de crear un nuevo registro de viaje, el cual recibe un empleado activo de la empresa, la fecha del viaje, el destino y los ítems. Cada ítem corresponde a un producto o servicio gastado dentro del viaje, estos pueden ser hospedaje, transporte, comida y recuerdos.  | Diego Tiria| Omar Pérez|
+| RF_001  | Deseo que la aplicación tenga la opción de crear un nuevo registro de viaje, el cual recibe un empleado activo de la empresa, la fecha del viaje, el destino y los ítems. Cada ítem corresponde a un producto o servicio gastado dentro del viaje, estos pueden ser hospedaje, transporte, comida y recuerdos. Cada viaje se debe guardar en documento de texto  | Diego Tiria| Omar Pérez|
 | RF_002  | Requiero que la aplicación actualice el monto total del viaje cada vez que se haga una modificación en los ítems de los gastos. | Diego Tiria| Omar Pérez|
 | RF_003  | Necesito poder guardar la información de cada viaje que se crea en la aplicación. Para esto requiero un botón de guardado, que al oprimirlo me pida el nombre del archivo y me almacene la información en un archivo .txt | Diego Tiria| Omar Pérez|
 | RF_004  | Deseo que cuando se inicie la aplicación  muestre la lista de los archivos anteriormente creados y me permita seleccionar cada uno de ellos, cuando se tiene un archivo seleccionado el programa me debe permitir: abrir y/o eliminar el archivo. | Diego Tiria| Omar Pérez|
