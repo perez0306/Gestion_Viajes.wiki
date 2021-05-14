@@ -1,7 +1,7 @@
 
 | Código | Nombre Corto | Descripción | Prioridad |  
 | ------------- | ------------- | ------------- | ------------- | 
-| [CU00](CU00-CrearViaje) | Crear viaje | Crear un nuevo viaje | Alta|
+| [CU00](CU00-CrearViaje) | Crear viaje | El programa me va a permitir crear un nuevo viaje | Alta|
 | [CU01](CU01-AgregarItems) | Agregar ítems proyectados del viaje | La aplicación me va a permitir añadir ítems de lo gastado en el viaje. Cada ítem es el servicio o producto que uso el empleado en el viaje. | Alta |
 | [CU02](CU02-EliminarItems) | Eliminar ítems proyectados del viaje | La aplicación me va a permitir eliminar los ítems añadidos anteriormente. Se debe aclarar que se debe haber creado un mínimo un ítem para esta funcionalidad.| Alta |
 | [CU03](CU03-SumarItems) | Sumar ítems proyectados del viaje | La aplicación va a sumar cada vez que se agregue o elimine un ítem del viaje, teniendo siempre el monto actualizado de lo se va a gastar en el viaje | Alta |
