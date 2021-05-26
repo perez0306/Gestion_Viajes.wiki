@@ -15,5 +15,5 @@ Proyecto que se encarga de la gestión de los viajes laborales de una empresa, e
 Para el desarrollo del programa se realizo con metodología de cascada. 
 
 
-Autor: Omar Andres Perez Gil - Estudiante Ing Sistemas / Universidad Central
+Autor: Omar Andres Perez Gil - Estudiante Ing Sistemas / Universidad Central                                                                                                          
 Tutor: Giovanny Alexander Briceño
