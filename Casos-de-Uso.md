@@ -11,5 +11,5 @@
 | [CU7](CU7-MontoAproximado) | Valor proyectado| El programa me va a permitir crear una proyección de lo que se tiene pensado gastar, al final este valor se podrá comparar con el valor realmente gastado. | Medio |
 | [CU8](CU8-AñadirProducto-Servicio) | Añadir Producto/Servicio | El usuario va a poder añadir un nuevo producto o servicio para los viajes de la empresa | Medio |
 | [CU9](CU9-EliminarProducto-Servicio) | Eliminar Producto/Servicio | El usuario va a poder eliminar un producto o servicio para los viajes de la empresa | Medio |
-| [C10](CU10-ModificarProducto-Servicio) | Modificar Producto-Servicio | El usuario va a poder modificar un  producto o servicio para los viajes de la empresa | Medio |
-| [C11](CU11-ActualizarPlanta) | Actualizar planta| El usuario tiene la posibilidad de actualizar la planta de empleados de la empresa en el momento que lo vea conveniente | Alta |
+| [CU10](CU10-ModificarProducto-Servicio) | Modificar Producto-Servicio | El usuario va a poder modificar un  producto o servicio para los viajes de la empresa | Medio |
+| [CU11](CU11-ActualizarPlanta) | Actualizar planta| El usuario tiene la posibilidad de actualizar la planta de empleados de la empresa en el momento que lo vea conveniente | Alta |
